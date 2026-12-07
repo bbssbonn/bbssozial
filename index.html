@@ -1,0 +1,847 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BBS Sozial | Beraten · Begleiten · Stärken</title>
+
+<style>
+:root {
+  --teal: #087f80;
+  --dark: #12364b;
+  --mint: #eaf5f2;
+  --white: #ffffff;
+  --text: #344852;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 20px #0000000d;
+}
+
+nav {
+  min-height: 95px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 300px;
+  max-width: 48%;
+  height: auto;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover { color: var(--teal); }
+
+.btn {
+  display: inline-block;
+  background: var(--teal);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--dark);
+  transform: translateY(-3px);
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(120deg, #eaf5f2, #ffffff);
+  padding: 65px 0;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 55px);
+  color: var(--dark);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 750px;
+  margin-bottom: 25px;
+}
+
+.hero-label {
+  color: var(--teal);
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+/* THREE IMAGES */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  border-radius: 17px;
+  box-shadow: 0 10px 30px #12364b20;
+  transition: .4s;
+}
+
+.gallery img:hover {
+  transform: translateY(-7px);
+}
+
+/* VALUES */
+
+.values {
+  background: var(--teal);
+  color: white;
+  padding: 23px 0;
+}
+
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 85px 0;
+}
+
+h2 {
+  color: var(--dark);
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: var(--teal);
+  margin-bottom: 12px;
+}
+
+.intro {
+  max-width: 800px;
+  margin-bottom: 35px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.card {
+  padding: 30px;
+  background: white;
+  border: 1px solid #dcebe7;
+  border-radius: 17px;
+  box-shadow: 0 10px 30px #12364b0b;
+}
+
+.soft { background: var(--mint); }
+
+.card ul {
+  padding-left: 20px;
+}
+
+/* SERVICES */
+
+.services {
+  background: #f7fbfa;
+}
+
+.service-card {
+  padding: 30px;
+  border-radius: 17px;
+  background: white;
+  border-top: 5px solid var(--teal);
+  box-shadow: 0 10px 30px #12364b0b;
+}
+
+.law {
+  color: var(--teal);
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* LANGUAGES */
+
+.languages {
+  background: var(--mint);
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.language {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  font-weight: bold;
+  color: var(--dark);
+  border: 1px solid #d4e9e3;
+}
+
+/* APPOINTMENT */
+
+.appointment {
+  background: linear-gradient(135deg, #12364b, #087f80);
+  color: white;
+}
+
+.appointment h2,
+.appointment h3 {
+  color: white;
+}
+
+.appointment .intro p {
+  color: #e0eeee;
+}
+
+.appointment-box {
+  background: white;
+  color: var(--text);
+  padding: 35px;
+  max-width: 800px;
+  margin: auto;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px #00000025;
+}
+
+.appointment-box h3 {
+  color: var(--dark);
+  font-size: 25px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+.field.full {
+  grid-column: 1 / -1;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 7px;
+  color: var(--dark);
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccdcd8;
+  border-radius: 9px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #087f8050;
+  border-color: var(--teal);
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.form-note {
+  font-size: 13px;
+  color: #687982;
+  margin: 12px 0;
+}
+
+/* CONTACT */
+
+.contact {
+  background: #f5faf9;
+}
+
+.contact-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid #dcebe7;
+}
+
+.contact-box a {
+  color: var(--teal);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-box p {
+  margin-bottom: 12px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #102b3b;
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+}
+
+footer p {
+  margin: 5px;
+  font-size: 14px;
+}
+
+@media(max-width: 850px) {
+  nav {
+    flex-wrap: wrap;
+    padding: 15px 0;
+  }
+
+  nav ul {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery img {
+    height: 250px;
+  }
+
+  .grid-2, .contact-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 600px) {
+  section { padding: 55px 0; }
+
+  .value-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .language-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .field.full {
+    grid-column: auto;
+  }
+
+  .appointment-box {
+    padding: 22px;
+  }
+
+  h2 { font-size: 28px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<div class="container">
+<nav>
+
+<a href="#home">
+<img src="bbs-sozial-logo.png"
+     class="logo"
+     alt="BBS Sozial Logo">
+</a>
+
+<ul>
+<li><a href="#home">Startseite</a></li>
+<li><a href="#about">Über uns</a></li>
+<li><a href="#services">Leistungen</a></li>
+<li><a href="#languages">Sprachen</a></li>
+<li><a href="#appointment">Termin</a></li>
+<li><a href="#contact">Kontakt</a></li>
+</ul>
+
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container">
+
+<div class="hero-label">
+MENSCHLICH · KULTURSENSIBEL · MEHRSPRACHIG
+</div>
+
+<h1>
+Menschen stärken.<br>
+Familien begleiten.<br>
+Perspektiven eröffnen.
+</h1>
+
+<p>
+BBS Sozial steht für eine wertschätzende, fachlich fundierte
+und kultursensible Unterstützung von Kindern, Jugendlichen
+und Familien.
+</p>
+
+<a href="#services" class="btn">Unsere Leistungen</a>
+<a href="#appointment" class="btn">Termin vereinbaren</a>
+
+<!-- THREE PROFESSIONAL IMAGES -->
+
+<div class="gallery">
+
+<img
+src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900"
+alt="Familie und Zusammenhalt">
+
+<img
+src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=900"
+alt="Gemeinschaft und Unterstützung">
+
+<img
+src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900"
+alt="Zusammenarbeit und Beratung">
+
+</div>
+
+</div>
+</section>
+
+<!-- VALUES -->
+
+<div class="values">
+<div class="container value-grid">
+<div>MENSCHLICH</div>
+<div>KULTURSENSIBEL</div>
+<div>MEHRSPRACHIG</div>
+<div>KOMPETENT</div>
+</div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container">
+
+<h2>Über BBS Sozial</h2>
+
+<div class="intro">
+<p>
+Jede Familie bringt eigene Erfahrungen, Stärken und
+Herausforderungen mit. Wir begegnen ihr respektvoll
+und auf Augenhöhe. Unsere Arbeit orientiert sich am
+individuellen Bedarf und an den Ressourcen der Familie.
+</p>
+</div>
+
+<div class="grid-2">
+
+<div class="card soft">
+<h3>Unser Ansatz</h3>
+<ul>
+<li>Respektvolle Zusammenarbeit</li>
+<li>Verständliche Kommunikation</li>
+<li>Stärkung elterlicher Kompetenzen</li>
+<li>Förderung von Selbstständigkeit</li>
+<li>Ressourcenorientierte Unterstützung</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Unser Ziel</h3>
+<p>
+Familien stärken, Entwicklung ermöglichen und
+tragfähige Perspektiven gemeinsam gestalten.
+Wir begleiten Menschen in herausfordernden
+Lebenssituationen.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+<div class="container">
+
+<h2>Unsere Leistungen</h2>
+
+<p class="intro">
+Geplante ambulante Hilfen im Bereich der Kinder-
+und Jugendhilfe.
+</p>
+
+<div class="grid-2">
+
+<div class="service-card">
+<div class="law">§ 31 SGB VIII</div>
+<h3>Sozialpädagogische Familienhilfe (SPFH)</h3>
+<p>
+Unterstützung von Familien bei Erziehungsaufgaben,
+im Alltag, bei Konflikten und in belastenden
+Lebenssituationen.
+</p>
+</div>
+
+<div class="service-card">
+<div class="law">§ 30 SGB VIII</div>
+<h3>Erziehungsbeistandschaft</h3>
+<p>
+Begleitung und Unterstützung von Kindern und
+Jugendlichen bei persönlichen, schulischen
+und sozialen Herausforderungen.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- LANGUAGES -->
+
+<section class="languages" id="languages">
+<div class="container">
+
+<h2>Unsere Sprachen</h2>
+
+<p class="intro">
+Sprache schafft Vertrauen. Durch unterschiedliche
+Sprachkenntnisse können wir Zugänge erleichtern
+und Familien besser erreichen.
+</p>
+
+<div class="language-grid">
+<div class="language">Türkisch</div>
+<div class="language">Englisch</div>
+<div class="language">Persisch (Farsi)</div>
+<div class="language">Paschtu</div>
+<div class="language">Urdu</div>
+<div class="language">Hindi</div>
+</div>
+
+</div>
+</section>
+
+<!-- PARTNERS -->
+
+<section id="partners">
+<div class="container">
+
+<h2>Für Jugendämter und Kooperationspartner</h2>
+
+<p class="intro">
+BBS Sozial möchte mit öffentlichen und freien Trägern
+zusammenarbeiten und ein verlässlicher Partner in
+der ambulanten Kinder- und Jugendhilfe sein.
+</p>
+
+<div class="grid-2">
+
+<div class="card soft">
+<h3>Wofür wir stehen</h3>
+<ul>
+<li>Menschliche Haltung</li>
+<li>Kultursensibles Handeln</li>
+<li>Mehrsprachige Zugänge</li>
+<li>Sozialpädagogische Kompetenz</li>
+</ul>
+</div>
+
+<div class="card soft">
+<h3>Was uns wichtig ist</h3>
+<ul>
+<li>Verlässlichkeit und Klarheit</li>
+<li>Schutz und Wohl des Kindes</li>
+<li>Zusammenarbeit auf Augenhöhe</li>
+<li>Reflexion und Qualität</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- APPOINTMENT BOOKING -->
+
+<section class="appointment" id="appointment">
+<div class="container">
+
+<div class="intro">
+<h2>Termin vereinbaren</h2>
+<p>
+Sie möchten BBS Sozial kennenlernen oder ein
+persönliches Gespräch vereinbaren?
+Wir freuen uns auf Ihre Anfrage.
+</p>
+</div>
+
+<div class="appointment-box">
+
+<h3>Ihre Terminanfrage</h3>
+
+<p>
+Bitte füllen Sie das folgende Formular aus.
+Wir freuen uns auf Ihre Nachricht.
+</p>
+
+<form id="appointmentForm">
+
+<div class="form-grid">
+
+<div class="field">
+<label for="name">Vor- und Nachname *</label>
+<input type="text" id="name" required
+placeholder="Ihr Name">
+</div>
+
+<div class="field">
+<label for="phone">Telefonnummer *</label>
+<input type="tel" id="phone" required
+placeholder="Ihre Telefonnummer">
+</div>
+
+<div class="field">
+<label for="email">E-Mail-Adresse</label>
+<input type="email" id="email"
+placeholder="Ihre E-Mail">
+</div>
+
+<div class="field">
+<label for="date">Wunschdatum *</label>
+<input type="date" id="date" required>
+</div>
+
+<div class="field">
+<label for="time">Wunschzeit</label>
+<select id="time">
+<option value="">Bitte auswählen</option>
+<option>09:00 Uhr</option>
+<option>10:00 Uhr</option>
+<option>11:00 Uhr</option>
+<option>12:00 Uhr</option>
+<option>13:00 Uhr</option>
+<option>14:00 Uhr</option>
+<option>15:00 Uhr</option>
+<option>16:00 Uhr</option>
+</select>
+</div>
+
+<div class="field">
+<label for="type">Art des Gesprächs</label>
+<select id="type">
+<option>Erstgespräch</option>
+<option>Beratungsgespräch</option>
+<option>Kooperationsgespräch</option>
+<option>Sonstiges</option>
+</select>
+</div>
+
+<div class="field full">
+<label for="message">Ihre Nachricht</label>
+<textarea id="message"
+placeholder="Wie können wir Ihnen helfen?"></textarea>
+</div>
+
+</div>
+
+<p class="form-note">
+* Pflichtfelder. Ihre Anfrage ist zunächst unverbindlich.
+Ein Termin gilt erst nach persönlicher Bestätigung als vereinbart.
+</p>
+
+<button type="submit" class="btn">
+Terminanfrage senden
+</button>
+
+</form>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+<div class="container">
+
+<h2>Kontakt</h2>
+
+<div class="contact-box">
+
+<div>
+<h3>BBS SOZIAL</h3>
+<p>Beraten · Begleiten · Stärken</p>
+<p>Menschlich · Kultursensibel · Mehrsprachig · Kompetent</p>
+
+<h3>Firmenanschrift</h3>
+<p>
+Matthias Curt-Straße 63<br>
+50374 Erftstadt
+</p>
+</div>
+
+<div>
+<h3>Ansprechpartner</h3>
+
+<p>
+<strong>Muhammet Uzunoglu</strong><br>
+Diplom-Sozialarbeiter/-Sozialpädagoge (FH), Geschäftsführer
+</p>
+
+<p><strong>Omar Momand</strong></p>
+
+<h3>Telefon</h3>
+<p>
+<a href="tel:+491724695243">0172 4695243</a><br>
+<a href="tel:+491726070376">0172 6070376</a>
+</p>
+
+<h3>E-Mail</h3>
+<p>Bitte Ihre offizielle E-Mail-Adresse ergänzen.</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+<p>© <span id="year"></span> BBS SOZIAL</p>
+<p>BERATEN · BEGLEITEN · STÄRKEN</p>
+<p>Matthias Curt-Straße 63 · 50374 Erftstadt</p>
+</div>
+</footer>
+
+<script>
+
+// Current year
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+// Prevent selecting a past appointment date
+const dateInput = document.getElementById("date");
+dateInput.min = new Date().toISOString().split("T")[0];
+
+// Appointment request
+document.getElementById("appointmentForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const email = document.getElementById("email").value;
+  const date = document.getElementById("date").value;
+  const time = document.getElementById("time").value;
+  const type = document.getElementById("type").value;
+  const message = document.getElementById("message").value;
+
+  // Replace this address with your official company email
+  const companyEmail = "IHRE-EMAIL@BEISPIEL.DE";
+
+  const subject = encodeURIComponent(
+    "Neue Terminanfrage - BBS Sozial"
+  );
+
+  const body = encodeURIComponent(
+    "Neue Terminanfrage\n\n" +
+    "Name: " + name + "\n" +
+    "Telefon: " + phone + "\n" +
+    "E-Mail: " + email + "\n" +
+    "Datum: " + date + "\n" +
+    "Uhrzeit: " + time + "\n" +
+    "Gesprächsart: " + type + "\n\n" +
+    "Nachricht:\n" + message
+  );
+
+  window.location.href =
+    "mailto:" + companyEmail +
+    "?subject=" + subject +
+    "&body=" + body;
+
+});
+
+</script>
+
+</body>
+</html>
