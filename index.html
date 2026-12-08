@@ -316,6 +316,45 @@ textarea {
   margin: 12px 0;
 }
 
+/* CONTACT PERSONS */
+
+.contact-persons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.person-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  background: #f7fbfa;
+  border: 1px solid #dcebe7;
+  border-radius: 16px;
+}
+
+.person-photo {
+  width: 112px;
+  height: 112px;
+  flex: 0 0 112px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 5px 18px #12364b20;
+}
+
+.person-info strong {
+  display: block;
+  color: var(--dark);
+  font-size: 19px;
+  margin-bottom: 5px;
+}
+
+.person-info p { margin: 0; }
+
 /* CONTACT */
 
 .contact {
@@ -380,6 +419,10 @@ footer p {
   .grid-2, .contact-box {
     grid-template-columns: 1fr;
   }
+
+  .contact-persons {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media(max-width: 600px) {
@@ -407,6 +450,11 @@ footer p {
   }
 
   h2 { font-size: 28px; }
+
+  .person-card {
+    flex-direction: column;
+    text-align: center;
+  }
 }
 </style>
 </head>
@@ -760,12 +808,30 @@ Matthias Curt-Straße 63<br>
 <div>
 <h3>Ansprechpartner</h3>
 
-<p>
-<strong>Muhammet Uzunoglu</strong><br>
-Diplom-Sozialarbeiter/-Sozialpädagoge (FH), Geschäftsführer
-</p>
+<div class="contact-persons">
 
-<p><strong>Omar Momand</strong></p>
+  <div class="person-card">
+    <img class="person-photo"
+         src="muhammet-uzunoglu.jpg"
+         alt="Foto von Muhammet Uzunoglu">
+
+    <div class="person-info">
+      <strong>Muhammet Uzunoglu</strong>
+      <p>Diplom-Sozialarbeiter/-Sozialpädagoge (FH), Geschäftsführer</p>
+    </div>
+  </div>
+
+  <div class="person-card">
+    <img class="person-photo"
+         src="omar-momand.jpg"
+         alt="Foto von Omar Momand">
+
+    <div class="person-info">
+      <strong>Omar Momand</strong>
+    </div>
+  </div>
+
+</div>
 
 <h3>Telefon</h3>
 <p>
