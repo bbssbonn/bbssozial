@@ -1,71 +1,334 @@
-
 media:
-  input: public/uploads
+  input: uploads
   output: /uploads
 
 content:
   - name: homepage
-    label: Website HTML
+    label: Website – alle Bereiche
     type: file
-    path: index.html
+    path: data/homepage.json
     fields:
-      - name: html
-        label: HTML Source
-        type: code
+      - name: site
+        label: Website und Logo
+        type: object
+        fields:
+          - name: title
+            label: Seitentitel
+            type: string
+          - name: logo
+            label: Logo
+            type: image
 
-  - name: posts
-    label: Blog posts
-    type: collection
-    path: content/posts
-    filename: "{year}-{month}-{day}-{primary}.md"
-    view:
-      fields:
-        - title
-        - date
-      default:
-        sort: date
-        order: desc
-    fields:
-      - name: title
-        label: Title
+      - name: navigation
+        label: Navigation
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Menütext
+            type: string
+          - name: target
+            label: Zielbereich (ID)
+            type: string
+
+      - name: hero
+        label: Startseite – Hauptbereich
+        type: object
+        fields:
+          - name: label
+            label: Oberer Text
+            type: string
+          - name: heading
+            label: Hauptüberschrift
+            type: text
+          - name: description
+            label: Beschreibung
+            type: text
+          - name: services_button
+            label: Button – Leistungen
+            type: string
+          - name: appointment_button
+            label: Button – Termin
+            type: string
+          - name: gallery
+            label: Startseitenbilder (jedes Bild einzeln)
+            type: object
+            list: true
+            fields:
+              - name: image
+                label: Bild
+                type: image
+              - name: alt
+                label: Bildbeschreibung
+                type: string
+
+      - name: values
+        label: Unsere Werte
         type: string
-        required: true
-      - name: date
-        label: Date
-        type: date
-      - name: cover
-        label: Cover image
-        type: image
-      - name: seo
-        label: SEO
-        component: seo
-      - name: body
-        label: Content
-        type: rich-text
+        list: true
 
-  - name: settings
-    label: Site settings
-    type: file
-    path: data/settings.json
-    fields:
-      - name: title
-        label: Website title
-        type: string
-      - name: seo
-        label: SEO
-        component: seo
+      - name: about
+        label: Über uns
+        type: object
+        fields:
+          - name: title
+            label: Überschrift
+            type: string
+          - name: intro
+            label: Einleitung
+            type: text
+          - name: cards
+            label: Inhaltskarten
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Kartentitel
+                type: string
+              - name: style
+                label: Kartenstil (soft oder leer)
+                type: string
+              - name: items
+                label: Listenpunkte
+                type: string
+                list: true
+              - name: description
+                label: Beschreibung
+                type: text
 
-components:
-  seo:
-    type: object
-    label: SEO settings
-    fields:
-      - name: description
-        label: Description
-        type: text
-      - name: image
-        label: SEO image
-        type: image
+      - name: services
+        label: Leistungen
+        type: object
+        fields:
+          - name: title
+            label: Überschrift
+            type: string
+          - name: intro
+            label: Einleitung
+            type: text
+          - name: items
+            label: Dienstleistungen (einzeln bearbeiten)
+            type: object
+            list: true
+            fields:
+              - name: law
+                label: Gesetzliche Grundlage
+                type: string
+              - name: title
+                label: Name der Leistung
+                type: string
+              - name: description
+                label: Beschreibung
+                type: text
+              - name: image
+                label: Bild zur Leistung
+                type: image
+
+      - name: interpreting
+        label: Dolmetschertätigkeit
+        type: object
+        fields:
+          - name: title
+            label: Überschrift
+            type: string
+          - name: intro
+            label: Einleitung
+            type: text
+          - name: cards
+            label: Dolmetsch-Angebote (einzeln)
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Titel
+                type: string
+              - name: description
+                label: Beschreibung
+                type: text
+              - name: image
+                label: Bild
+                type: image
+          - name: languages_title
+            label: Überschrift – Sprachen
+            type: string
+          - name: languages
+            label: Sprachen
+            type: string
+            list: true
+          - name: closing_label
+            label: Abschlusstitel
+            type: string
+          - name: closing_text
+            label: Abschlusstext
+            type: text
+
+      - name: partners
+        label: Kooperationspartner
+        type: object
+        fields:
+          - name: title
+            label: Überschrift
+            type: string
+          - name: intro
+            label: Einleitung
+            type: text
+          - name: cards
+            label: Inhaltskarten
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Kartentitel
+                type: string
+              - name: style
+                label: Kartenstil
+                type: string
+              - name: items
+                label: Listenpunkte
+                type: string
+                list: true
+
+      - name: appointment
+        label: Terminanfrage – Formular
+        type: object
+        fields:
+          - name: title
+            label: Überschrift
+            type: string
+          - name: intro
+            label: Einleitung
+            type: text
+          - name: form_title
+            label: Formularüberschrift
+            type: string
+          - name: form_intro
+            label: Formularbeschreibung
+            type: text
+          - name: name_label
+            label: Name – Beschriftung
+            type: string
+          - name: name_placeholder
+            label: Name – Platzhalter
+            type: string
+          - name: phone_label
+            label: Telefon – Beschriftung
+            type: string
+          - name: phone_placeholder
+            label: Telefon – Platzhalter
+            type: string
+          - name: email_label
+            label: E-Mail – Beschriftung
+            type: string
+          - name: email_placeholder
+            label: E-Mail – Platzhalter
+            type: string
+          - name: date_label
+            label: Datum – Beschriftung
+            type: string
+          - name: time_label
+            label: Uhrzeit – Beschriftung
+            type: string
+          - name: time_options
+            label: Uhrzeit-Auswahl
+            type: string
+            list: true
+          - name: type_label
+            label: Gesprächsart – Beschriftung
+            type: string
+          - name: type_options
+            label: Gesprächsarten
+            type: string
+            list: true
+          - name: message_label
+            label: Nachricht – Beschriftung
+            type: string
+          - name: message_placeholder
+            label: Nachricht – Platzhalter
+            type: string
+          - name: note
+            label: Hinweis unter dem Formular
+            type: text
+          - name: submit_label
+            label: Buttontext
+            type: string
+
+      - name: contact
+        label: Kontakt und Ansprechpartner
+        type: object
+        fields:
+          - name: title
+            label: Überschrift
+            type: string
+          - name: company_name
+            label: Firmenname
+            type: string
+          - name: slogan
+            label: Slogan
+            type: string
+          - name: description
+            label: Zusatztext
+            type: string
+          - name: address_title
+            label: Überschrift – Anschrift
+            type: string
+          - name: address_lines
+            label: Anschrift (Zeilen)
+            type: string
+            list: true
+          - name: people_title
+            label: Überschrift – Ansprechpartner
+            type: string
+          - name: people
+            label: Personen (Foto und Text einzeln)
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: Name
+                type: string
+              - name: role
+                label: Funktion
+                type: text
+              - name: photo
+                label: Personenfoto
+                type: image
+          - name: phone_title
+            label: Überschrift – Telefon
+            type: string
+          - name: phones
+            label: Telefonnummern
+            type: object
+            list: true
+            fields:
+              - name: display
+                label: Angezeigte Nummer
+                type: string
+              - name: link
+                label: Telefonnummer für Anruf-Link
+                type: string
+          - name: email_title
+            label: Überschrift – E-Mail
+            type: string
+          - name: email
+            label: E-Mail-Adresse
+            type: string
+          - name: email_placeholder_text
+            label: Text, wenn keine E-Mail eingetragen ist
+            type: string
+
+      - name: footer
+        label: Fußzeile
+        type: object
+        fields:
+          - name: copyright_name
+            label: Name im Copyright
+            type: string
+          - name: slogan
+            label: Slogan
+            type: string
+          - name: address
+            label: Anschrift
+            type: string
 
 settings:
   content:
