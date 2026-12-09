@@ -1,31 +1,46 @@
+
 media:
   input: public/uploads
   output: /uploads
 
-content:  
-- name: homepage
+content:
+  - name: homepage
     label: Website HTML
     type: file
     path: index.html
-    format: code
+    fields:
+      - name: html
+        label: HTML Source
+        type: code
+
   - name: posts
     label: Blog posts
     type: collection
     path: content/posts
+    filename: "{year}-{month}-{day}-{primary}.md"
     view:
-      fields: [title, date]
-      default: { sort: date, order: desc }
+      fields:
+        - title
+        - date
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
+        label: Title
         type: string
         required: true
       - name: date
+        label: Date
         type: date
       - name: cover
+        label: Cover image
         type: image
       - name: seo
+        label: SEO
         component: seo
       - name: body
+        label: Content
         type: rich-text
 
   - name: settings
@@ -34,23 +49,23 @@ content:
     path: data/settings.json
     fields:
       - name: title
+        label: Website title
         type: string
       - name: seo
+        label: SEO
         component: seo
 
 components:
   seo:
     type: object
+    label: SEO settings
     fields:
       - name: description
+        label: Description
         type: text
       - name: image
+        label: SEO image
         type: image
-
-actions:
-  - name: deploy
-    label: Deploy site
-    workflow: deploy.yml
 
 settings:
   content:
