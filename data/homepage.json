@@ -1,0 +1,99 @@
+
+{
+  "site": {
+    "title": "BBS SOZIAL",
+    "logo": "/uploads/bbs-sozial-logo.png"
+  },
+  "hero": {
+    "label": "BERATEN · BEGLEITEN · STÄRKEN",
+    "heading": "Menschen stärken. Familien begleiten. Perspektiven eröffnen.",
+    "description": "Ambulante Hilfen und interkulturelle Familienbegleitung.",
+    "button_services": "Unsere Leistungen",
+    "button_appointment": "Termin anfragen",
+    "gallery": []
+  },
+  "values": [
+    "MENSCHLICH",
+    "KULTURSENSIBEL",
+    "MEHRSPRACHIG",
+    "KOMPETENT"
+  ],
+  "about": {
+    "heading": "Über uns",
+    "description": "Wir beraten, begleiten und stärken Menschen und Familien.",
+    "approach_title": "Unser Ansatz",
+    "approach_items": [],
+    "goal_title": "Unser Ziel",
+    "goal_description": "Perspektiven eröffnen und Familien stärken."
+  },
+  "services": {
+    "heading": "Unsere Leistungen",
+    "introduction": "Wir unterstützen Kinder, Jugendliche und Familien.",
+    "items": [
+      {
+        "law": "§31 SGB VIII",
+        "title": "Sozialpädagogische Familienhilfe (SPFH)",
+        "description": "Individuelle Unterstützung und Begleitung von Familien.",
+        "image": ""
+      },
+      {
+        "law": "§30 SGB VIII",
+        "title": "Erziehungsbeistandschaft",
+        "description": "Begleitung und Unterstützung von Kindern und Jugendlichen.",
+        "image": ""
+      }
+    ]
+  },
+  "interpreting": {
+    "heading": "Dolmetschertätigkeit als zweites Standbein",
+    "introduction": "Sprache verbindet Menschen. Wir bauen Brücken zwischen Menschen, Familien und Institutionen.",
+    "cards": [],
+    "languages": [
+      "Türkisch",
+      "Englisch",
+      "Persisch (Farsi)",
+      "Paschtu",
+      "Urdu",
+      "Hindi"
+    ],
+    "closing_text": "Kultursensibel dolmetschen, beraten, begleiten und stärken."
+  },
+  "partners": {
+    "heading": "Unsere Kooperationspartner",
+    "introduction": "Wir arbeiten mit Jugendämtern und anderen Trägern zusammen.",
+    "sections": []
+  },
+  "appointment": {
+    "heading": "Termin anfragen",
+    "description": "Nehmen Sie Kontakt mit uns auf.",
+    "form_heading": "Ihre Anfrage",
+    "submit_label": "Anfrage senden"
+  },
+  "contact": {
+    "heading": "Kontakt",
+    "company_name": "BBS SOZIAL",
+    "slogan": "BERATEN · BEGLEITEN · STÄRKEN",
+    "address": "Matthias Curt-Straße 63, 50374 Erftstadt",
+    "email": "",
+    "phones": [
+      "01724695243",
+      "01726070376"
+    ],
+    "people": [
+      {
+        "name": "Muhammet Uzunoglu",
+        "role": "Geschäftsführer",
+        "photo": "/muhammet-uzunoglu.jpg"
+      },
+      {
+        "name": "Omar Momand",
+        "role": "Ansprechpartner",
+        "photo": "/omar-momand.jpg"
+      }
+    ]
+  },
+  "footer": {
+    "slogan": "BERATEN · BEGLEITEN · STÄRKEN",
+    "address": "Matthias Curt-Straße 63, 50374 Erftstadt"
+  }
+}
