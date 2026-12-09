@@ -1,16 +1,36 @@
-
 {
   "site": {
-    "title": "BBS SOZIAL",
-    "logo": "/uploads/bbs-sozial-logo.png"
+    "title": "BBS Sozial | Beraten · Begleiten · Stärken",
+    "logo": "bbs-sozial-logo.png"
   },
+  "navigation": [
+    {"label": "Startseite", "target": "home"},
+    {"label": "Über uns", "target": "about"},
+    {"label": "Leistungen", "target": "services"},
+    {"label": "Dolmetschen", "target": "dolmetschen"},
+    {"label": "Termin", "target": "appointment"},
+    {"label": "Kontakt", "target": "contact"}
+  ],
   "hero": {
-    "label": "BERATEN · BEGLEITEN · STÄRKEN",
-    "heading": "Menschen stärken. Familien begleiten. Perspektiven eröffnen.",
-    "description": "Ambulante Hilfen und interkulturelle Familienbegleitung.",
-    "button_services": "Unsere Leistungen",
-    "button_appointment": "Termin anfragen",
-    "gallery": []
+    "label": "MENSCHLICH · KULTURSENSIBEL · MEHRSPRACHIG",
+    "heading": "Menschen stärken.\nFamilien begleiten.\nPerspektiven eröffnen.",
+    "description": "BBS Sozial steht für eine wertschätzende, fachlich fundierte und kultursensible Unterstützung von Kindern, Jugendlichen und Familien. Wir verbinden Menschen, fördern Verständigung und eröffnen neue Perspektiven.",
+    "services_button": "Unsere Leistungen",
+    "appointment_button": "Termin vereinbaren",
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900",
+        "alt": "Familie und Zusammenhalt"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=900",
+        "alt": "Gemeinschaft und Unterstützung"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900",
+        "alt": "Zusammenarbeit und Beratung"
+      }
+    ]
   },
   "values": [
     "MENSCHLICH",
@@ -19,35 +39,64 @@
     "KOMPETENT"
   ],
   "about": {
-    "heading": "Über uns",
-    "description": "Wir beraten, begleiten und stärken Menschen und Familien.",
-    "approach_title": "Unser Ansatz",
-    "approach_items": [],
-    "goal_title": "Unser Ziel",
-    "goal_description": "Perspektiven eröffnen und Familien stärken."
+    "title": "Über BBS Sozial",
+    "intro": "Jeder Mensch und jede Familie bringt eigene Erfahrungen, Stärken und Herausforderungen mit. Wir begegnen allen Menschen respektvoll und auf Augenhöhe. Unsere Arbeit ist ressourcenorientiert, kultursensibel und richtet sich nach dem individuellen Bedarf.",
+    "cards": [
+      {
+        "title": "Unser Ansatz",
+        "style": "soft",
+        "items": [
+          "Respektvolle Zusammenarbeit",
+          "Kultursensible Kommunikation",
+          "Interkulturelle Kompetenz",
+          "Stärkung elterlicher Kompetenzen",
+          "Förderung von Selbstständigkeit",
+          "Ressourcenorientierte Unterstützung"
+        ],
+        "description": ""
+      },
+      {
+        "title": "Unser Ziel",
+        "style": "",
+        "items": [],
+        "description": "Familien stärken, Entwicklung ermöglichen und tragfähige Perspektiven gemeinsam gestalten. Wir begleiten Menschen in herausfordernden Lebenssituationen und unterstützen sie dabei, eigene Stärken zu entdecken und zu nutzen."
+      }
+    ]
   },
   "services": {
-    "heading": "Unsere Leistungen",
-    "introduction": "Wir unterstützen Kinder, Jugendliche und Familien.",
+    "title": "Unsere Leistungen",
+    "intro": "Ambulante Hilfen im Bereich der Kinder- und Jugendhilfe. Wir unterstützen Familien und junge Menschen individuell, wertschätzend und kultursensibel.",
     "items": [
       {
-        "law": "§31 SGB VIII",
+        "law": "§ 31 SGB VIII",
         "title": "Sozialpädagogische Familienhilfe (SPFH)",
-        "description": "Individuelle Unterstützung und Begleitung von Familien.",
+        "description": "Unterstützung von Familien bei Erziehungsaufgaben, im Alltag, bei Konflikten und in belastenden Lebenssituationen. Gemeinsam stärken wir die familiären Ressourcen und entwickeln neue Perspektiven.",
         "image": ""
       },
       {
-        "law": "§30 SGB VIII",
+        "law": "§ 30 SGB VIII",
         "title": "Erziehungsbeistandschaft",
-        "description": "Begleitung und Unterstützung von Kindern und Jugendlichen.",
+        "description": "Begleitung und Unterstützung von Kindern und Jugendlichen bei persönlichen, schulischen und sozialen Herausforderungen. Ziel ist es, ihre Selbstständigkeit und Entwicklung zu fördern.",
         "image": ""
       }
     ]
   },
   "interpreting": {
-    "heading": "Dolmetschertätigkeit als zweites Standbein",
-    "introduction": "Sprache verbindet Menschen. Wir bauen Brücken zwischen Menschen, Familien und Institutionen.",
-    "cards": [],
+    "title": "Dolmetschertätigkeit als zweites Standbein",
+    "intro": "Sprache verbindet Menschen. Mit unseren Sprachkenntnissen und unserer interkulturellen Erfahrung bauen wir Brücken zwischen Menschen, Familien und Institutionen. Kultursensibles Dolmetschen ergänzt unsere sozialpädagogische Arbeit als zweites Standbein von BBS Sozial.",
+    "cards": [
+      {
+        "title": "Kultursensibles Dolmetschen",
+        "description": "Wir unterstützen die Verständigung zwischen Menschen mit unterschiedlichen Sprachen und kulturellen Hintergründen. Dabei achten wir auf einen respektvollen Umgang, kulturelle Besonderheiten und eine klare, verständliche Kommunikation.",
+        "image": ""
+      },
+      {
+        "title": "Menschen und Kulturen verbinden",
+        "description": "Menschen unterschiedlicher Sprachen und Kulturen miteinander zu verbinden, ist ein wichtiger Bestandteil unserer Arbeit. Sprachliche und interkulturelle Kompetenz helfen, Brücken zu bauen, Vertrauen zu schaffen und Missverständnisse zu vermeiden.",
+        "image": ""
+      }
+    ],
+    "languages_title": "Unsere Sprachen",
     "languages": [
       "Türkisch",
       "Englisch",
@@ -56,44 +105,114 @@
       "Urdu",
       "Hindi"
     ],
-    "closing_text": "Kultursensibel dolmetschen, beraten, begleiten und stärken."
+    "closing_label": "Unser Anspruch:",
+    "closing_text": "Kultursensibel dolmetschen, beraten, begleiten und stärken. Wir verbinden Menschen durch Sprache, Verständnis und Respekt."
   },
   "partners": {
-    "heading": "Unsere Kooperationspartner",
-    "introduction": "Wir arbeiten mit Jugendämtern und anderen Trägern zusammen.",
-    "sections": []
-  },
-  "appointment": {
-    "heading": "Termin anfragen",
-    "description": "Nehmen Sie Kontakt mit uns auf.",
-    "form_heading": "Ihre Anfrage",
-    "submit_label": "Anfrage senden"
-  },
-  "contact": {
-    "heading": "Kontakt",
-    "company_name": "BBS SOZIAL",
-    "slogan": "BERATEN · BEGLEITEN · STÄRKEN",
-    "address": "Matthias Curt-Straße 63, 50374 Erftstadt",
-    "email": "",
-    "phones": [
-      "01724695243",
-      "01726070376"
-    ],
-    "people": [
+    "title": "Für Jugendämter und Kooperationspartner",
+    "intro": "BBS Sozial arbeitet partnerschaftlich mit öffentlichen und freien Trägern zusammen. Wir verbinden sozialpädagogische Begleitung mit interkultureller Kompetenz und kultursensibler Kommunikation.",
+    "cards": [
       {
-        "name": "Muhammet Uzunoglu",
-        "role": "Geschäftsführer",
-        "photo": "/muhammet-uzunoglu.jpg"
+        "title": "Wofür wir stehen",
+        "style": "soft",
+        "items": [
+          "Menschliche Haltung",
+          "Kultursensibles Handeln",
+          "Kultursensibles Dolmetschen",
+          "Interkulturelle Kompetenz",
+          "Sprachliche Verständigung"
+        ]
       },
       {
-        "name": "Omar Momand",
-        "role": "Ansprechpartner",
-        "photo": "/omar-momand.jpg"
+        "title": "Was uns wichtig ist",
+        "style": "soft",
+        "items": [
+          "Verlässlichkeit und Klarheit",
+          "Schutz und Wohl des Kindes",
+          "Zusammenarbeit auf Augenhöhe",
+          "Respekt und gegenseitiges Verständnis",
+          "Reflexion und Qualität"
+        ]
       }
     ]
   },
+  "appointment": {
+    "title": "Termin vereinbaren",
+    "intro": "Sie möchten BBS Sozial kennenlernen oder ein persönliches Gespräch vereinbaren? Wir freuen uns auf Ihre Anfrage.",
+    "form_title": "Ihre Terminanfrage",
+    "form_intro": "Bitte füllen Sie das folgende Formular aus. Wir freuen uns auf Ihre Nachricht.",
+    "name_label": "Vor- und Nachname *",
+    "name_placeholder": "Ihr Name",
+    "phone_label": "Telefonnummer *",
+    "phone_placeholder": "Ihre Telefonnummer",
+    "email_label": "E-Mail-Adresse",
+    "email_placeholder": "Ihre E-Mail",
+    "date_label": "Wunschdatum *",
+    "time_label": "Wunschzeit",
+    "time_options": [
+      "09:00 Uhr",
+      "10:00 Uhr",
+      "11:00 Uhr",
+      "12:00 Uhr",
+      "13:00 Uhr",
+      "14:00 Uhr",
+      "15:00 Uhr",
+      "16:00 Uhr"
+    ],
+    "type_label": "Art des Gesprächs",
+    "type_options": [
+      "Erstgespräch",
+      "Beratungsgespräch",
+      "Kooperationsgespräch",
+      "Dolmetschanfrage",
+      "Sonstiges"
+    ],
+    "message_label": "Ihre Nachricht",
+    "message_placeholder": "Wie können wir Ihnen helfen?",
+    "note": "* Pflichtfelder. Ihre Anfrage ist zunächst unverbindlich. Ein Termin gilt erst nach persönlicher Bestätigung als vereinbart.",
+    "submit_label": "Terminanfrage senden"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "company_name": "BBS SOZIAL",
+    "slogan": "Beraten · Begleiten · Stärken",
+    "description": "Menschlich · Kultursensibel · Interkulturell kompetent",
+    "address_title": "Firmenanschrift",
+    "address_lines": [
+      "Matthias Curt-Straße 63",
+      "50374 Erftstadt"
+    ],
+    "people_title": "Ansprechpartner",
+    "people": [
+      {
+        "name": "Muhammet Uzunoglu",
+        "role": "Diplom-Sozialarbeiter/-Sozialpädagoge (FH), Geschäftsführer",
+        "photo": "muhammet-uzunoglu.jpg"
+      },
+      {
+        "name": "Omar Momand",
+        "role": "",
+        "photo": "omar-momand.jpg"
+      }
+    ],
+    "phone_title": "Telefon",
+    "phones": [
+      {
+        "display": "0172 4695243",
+        "link": "+491724695243"
+      },
+      {
+        "display": "0172 6070376",
+        "link": "+491726070376"
+      }
+    ],
+    "email_title": "E-Mail",
+    "email": "",
+    "email_placeholder_text": "Bitte Ihre offizielle E-Mail-Adresse ergänzen."
+  },
   "footer": {
+    "copyright_name": "BBS SOZIAL",
     "slogan": "BERATEN · BEGLEITEN · STÄRKEN",
-    "address": "Matthias Curt-Straße 63, 50374 Erftstadt"
+    "address": "Matthias Curt-Straße 63 · 50374 Erftstadt"
   }
 }
