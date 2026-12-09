@@ -2,7 +2,12 @@ media:
   input: public/uploads
   output: /uploads
 
-content:
+content:  
+- name: homepage
+    label: Website HTML
+    type: file
+    path: index.html
+    format: code
   - name: posts
     label: Blog posts
     type: collection
